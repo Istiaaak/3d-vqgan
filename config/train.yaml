@@ -1,0 +1,12 @@
+
+defaults:
+  - dataset: ctspine1k
+  - model: vq_gan_3d
+  - _self_
+
+
+seed: 1
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}

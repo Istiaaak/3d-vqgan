@@ -1,0 +1,5 @@
+name: ctspine1k
+root_dir: /data/datasets/CTSpine1K/raw_data/CTs/CTs
+
+image_channels: 1
+spatial_size: [128, 128, 128]

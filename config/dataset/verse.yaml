@@ -1,0 +1,5 @@
+name: verse
+root_dir: ../data/CTs
+
+image_channels: 1
+spatial_size: [128, 128, 128]
